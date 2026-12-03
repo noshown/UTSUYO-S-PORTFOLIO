@@ -79,23 +79,44 @@ main{
 
 }
 
+/* PROJECT */
+
+
 .project{
 
     display: grid;
-    grid-template-columns: auto 1fr auto 1fr auto;
+    grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr));
     gap: 50px 50px;
-    padding-top: 50px;
-
+    padding: 50px 15px;
+    
 }
 
 .projectbloc {
 
-    height: 175px;
-    width: auto;
+    /* height: 175px; */
+    aspect-ratio: 2.35/ 1;
     background-color: crimson;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.projecticons{
+
+    display : flex;
+    flex-direction: row-reverse;
+    
+
+}
+
+.projecttitle{
+
+    grid-column: 1 / -1;
 
 
 }
+
 
 
 /* FOOTER */
