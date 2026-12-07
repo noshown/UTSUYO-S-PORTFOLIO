@@ -30,32 +30,77 @@ body{
 /* HEADER */
 
 
-
-.menu{
-    grid-column: 3;
-    align-self: self-end;
-    justify-self: self-end;
-}
-
-.menu li{
-    display: inline-block;
-    
-}
-
-
-
-div{
-    border: solid 1px red;
-}
-
 header{
 
     display: grid;
     grid-template-columns: 1fr 2fr 1fr;
     grid-column: 1/ span 3;
+    background-color: white;
+    color: black;
+    padding: 0 15px;
+}
+
+header a{
+
+    text-decoration: none;
+    color: black;
+
+}
+
+.menu{
+    grid-column: 3;
+    align-self:center;
+    justify-self:center;
+    font-family: "Barlow Condensed";
+    font-weight: 400;
+}
+
+
+
+.menu li{
+    display: inline-block;
+    margin: 0 15px;
     
 }
 
+.logo{
+
+    grid-column: 1;
+    align-self:center;
+    justify-self:center;
+
+}
+
+#temp_logo{
+
+
+    font-family: "Barlow Condensed" , sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    
+}
+
+
+.logo a{
+
+    text-decoration: none;
+    
+}
+
+
+.logo a :hover{
+
+    text-decoration: none;
+    
+
+}
+
+.logo a :visited{
+
+    text-decoration: none;
+    
+
+}
 
 
 /* MAIN */
@@ -64,7 +109,7 @@ main{
     grid-column: 1 / span 3;
     width: 100%;
     min-height: 0;
-    
+    font-family: "Work Sans", sans-serif;
     
 }
 
@@ -88,6 +133,8 @@ main{
     grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr));
     gap: 50px 50px;
     padding: 50px 15px;
+    max-width: 1400px;
+    margin: 0 auto;
     
 }
 
@@ -95,10 +142,12 @@ main{
 
     /* height: 175px; */
     aspect-ratio: 2.35/ 1;
-    background-color: crimson;
+    background-color: white;
+    box-shadow: -2px 2px 8px 2px rgba(0,0,0, 5%),
+                -1px 1px 3px 1px rgba(0,0,0, 10%);
     display: flex;
     flex-direction: column;
-    padding: 10px;
+    padding: 5px 20px;
     border-radius: 2px;
 }
 
@@ -106,6 +155,14 @@ main{
 
     display : flex;
     flex-direction: row-reverse;
+    margin-top: auto;
+    
+
+}
+
+.projecticons img{
+
+    max-width: 15%;
     
 
 }
@@ -117,6 +174,31 @@ main{
 
 }
 
+.contact{
+
+    display: flex;
+    flex-direction: column;
+    padding: 50px 15px;
+    max-width: 1400px;
+    margin: 0 auto;
+    
+}
+
+
+
+.about_me{
+
+    display: flex;
+    flex-direction: column;
+    padding: 50px 15px;
+    max-width: 1400px;
+    margin: 0 auto;
+    
+}
+
+
+
+
 
 
 /* FOOTER */
@@ -127,7 +209,15 @@ footer{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-column: 1 / span 3;
-    
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 500;
+}
+
+.copyright{
+
+    align-self: center;
+    justify-self: center;
+
 }
 
 .socials{
@@ -137,14 +227,14 @@ footer{
 }
 .socials ul{
 
-    align-self: self-end;
-    justify-self: self-end;
+    align-self: center;
+    justify-self: center;
 
 }
 
 .socials img{
 
-    max-width: 50px;
+    max-width: 25px;
 
 }
 
@@ -152,5 +242,6 @@ footer{
 .socials li {
 
     display: inline-block;
+    margin: 0 10px;
 
 }
