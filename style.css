@@ -31,9 +31,9 @@ body{
 
 
 header{
-
+    
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr ;
     grid-column: 1/ span 3;
     background-color: white;
     color: black;
@@ -156,7 +156,7 @@ main{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr));
     gap: 50px 50px;
-    padding: 50px 15px;
+    padding: 50px 50px;
     max-width: 1400px;
     margin: 0 auto;
     
@@ -289,4 +289,103 @@ footer{
     display: inline-block;
     margin: 0 10px;
 
+}
+
+@media screen and (max-width: 852px ) {
+
+        header{
+            
+            display: flex;
+            flex-direction : column;
+            background-color: white;
+            color: black;
+            padding: 0 15px;
+            align-items: center;
+
+        }
+
+        .menu{
+            grid-column: 3;
+            align-self:center;
+            justify-self:center;
+            font-family: "Barlow Condensed";
+            font-weight: 400;
+            font-size: .9rem;
+            
+            padding-inline-start: 0;
+        }
+
+        .menu ul{
+
+            padding: 0;
+        }
+
+        .menu li{
+            display: inline-block;
+            margin: 10px 10px;
+            
+            
+        }
+
+        .logo{
+
+            grid-column: 1;
+            align-self:center;
+            justify-self:center;
+            margin-top: 15px;
+
+        }
+
+        .logo img{
+
+
+            max-width: 125px;
+            
+        }
+
+        .hero {
+
+        
+        height: auto;
+        aspect-ratio: 4/3;
+       
+        
+        }
+    
+        footer{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        grid-column: 1 / span 3;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 500;
+       
+    }
+
+    .socials ul{
+
+            padding: 0;
+            margin-bottom: 25px;
+        }
+
+
+    .about_me{
+
+        padding: 15px 15px;
+
+        font-size: 14px;
+
+
+    }
+
+    .contact{
+
+        padding: 15px 15px;
+
+        font-size: 14px;
+
+
+    }
+    
 }
