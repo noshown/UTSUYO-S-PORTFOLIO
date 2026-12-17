@@ -20,3 +20,7 @@ As of now it this portfolio website is limited to 4 pages :
 	1. HTML
 	2. CSS
 	3. JAVASCRIPT
+
+## ACCESS AND DEPLOYMENT
+
+	In the scope of the exercice this project will be published usig github pages.
