@@ -70,9 +70,10 @@ if(hero){
 
     }
 
-    hero.addEventListener('mousedown', heroMouseDown);
-    hero.addEventListener('mouseup', heroMouseUp);
-    hero.addEventListener('mouseleave', heroMouseUp);
+    hero.addEventListener('pointerdown', heroMouseDown);
+    hero.addEventListener('pointerup', heroMouseUp);
+    hero.addEventListener('pointerleave', heroMouseUp);
+    hero.addEventListener('contextmenu', e=> {e.preventDefault()});
 
 }
 
